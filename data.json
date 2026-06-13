@@ -1,0 +1,30 @@
+[
+    {
+        "type": "income",
+        "amount": 3200000.0,
+        "category": "salary",
+        "description": "Monthly salary",
+        "date": "2026-06-12"
+    },
+    {
+        "type": "expense",
+        "amount": 750000.0,
+        "category": "cuota",
+        "description": "Cuota apartamento",
+        "date": "2026-06-12"
+    },
+    {
+        "type": "expense",
+        "amount": 79990.0,
+        "category": "internet",
+        "description": "Internet payment",
+        "date": "2026-06-12"
+    },
+    {
+        "type": "income",
+        "amount": 20000.0,
+        "category": "bonus",
+        "description": "work bonus",
+        "date": "2026-06-12"
+    }
+]
