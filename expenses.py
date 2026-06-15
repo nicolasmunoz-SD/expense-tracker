@@ -8,7 +8,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 DATA_FILE = "data.json"
 
 def load_data():
-    """Loads transactions from the JSON file. Returns a list."""
+    """Brings the transactions as a list."""
     if os.path.exists(DATA_FILE):
         with open(DATA_FILE, 'r') as f:
             return json.load(f)
@@ -16,7 +16,7 @@ def load_data():
 
 
 def save_data(transactions):
-    """Saves the transactions list to the JSON file."""
+    """Saves the transactions into the JSON file."""
     with open(DATA_FILE, 'w') as f:
         json.dump(transactions, f, indent=4)
 
@@ -24,7 +24,7 @@ def save_data(transactions):
 from datetime import date
 
 def get_valid_amount():
-    """Asks the user for a valid positive number. Keeps asking until it gets one."""
+    """The user must input a valid number and the else statement makes sure it keeps asking until it happens."""
     while True:
         try:
             amount = float(input("Amount: $"))
@@ -70,7 +70,7 @@ def add_transaction(transactions):
 
 
 def view_transactions(transactions):
-    """Displays all transactions in a formatted list."""
+    """Displays all transactions in a list."""
     print("\n--- All Transactions ---")
     
     if len(transactions) == 0:
@@ -119,7 +119,7 @@ def view_summary(transactions):
         print("You are within budget.")
 
 def view_by_category(transactions):
-    """Groups and displays total expenses by category."""
+    """Provides information of expenses by category."""
     print("\n--- Expenses by Category ---")
 
     if len(transactions) == 0:
